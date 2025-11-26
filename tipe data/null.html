@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Null</title>
+</head>
+<body>
+    <script>
+         //null adalah tipe data yang merepresentasikan "tidak ada nilai" atau "kosong"
+    //object yaitu data yang memiliki properti(objek variabel) dan metode(objek fungsi)
+    var a;
+    var a = null;
+    var b = null;
+        console.log(a);
+        console.log(b);
+        console.log(typeof a);// typeof untuk mengetahui tipe data
+
+
+        var biodata = {
+            namaDepan: "Benedict",
+            namaTengah: "Jethro",
+            namaBelakang: "Hura",
+            showName : function() {
+                alert(`Nama saya : ${this.namaDepan} ${this.namaTengah} ${this.namaBelakang}`);
+            }
+        };
+ biodata.showName();
+    </script>
+</body>
+</html>
